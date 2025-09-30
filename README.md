@@ -66,4 +66,4 @@ This project is licensed under the MIT License — see the [LICENSE](./LICENSE) 
 
 ## 🙌 Credits
 
-Built by [Darius Gabriel](https://github.com/yourusername) — systems-oriented full-stack developer and civic tech advocate in progress.
+Built by [Darius Gabriel](https://github.com/CyberArcenal) — systems-oriented full-stack developer and civic tech advocate in progress.
